@@ -1,0 +1,1351 @@
+{
+ "products": [
+  {
+   "slug": "iphone-18-pro",
+   "cat": "iphone",
+   "fabric": "new",
+   "name": {
+    "ru": "iPhone 18 Pro / 18 Pro Max, 256 GB"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "18 Pro · 256 GB",
+    "18 Pro Max · 256 GB"
+   ],
+   "lead": {
+    "ru": "Нові iPhone 18 Pro та 18 Pro Max на 256 GB — у кольорах Glacier Blue, Burgundy та Black. Інші моделі доступні до замовлення."
+   },
+   "details": [
+    {
+     "ru": "Нові, у коробці"
+    },
+    {
+     "ru": "Немає потрібної моделі — привеземо під замовлення"
+    }
+   ],
+   "colors": [
+    {
+     "id": "glacier",
+     "name": {
+      "ru": "Glacier Blue"
+     },
+     "hex": "#9db8cf",
+     "photos": [
+      "De2g57Ns_Tb_0",
+      "DfRSzOlsVFC_f2",
+      "DfRSzOlsVFC_f7",
+      "DfRSzOlsVFC_f8"
+     ]
+    },
+    {
+     "id": "burgundy",
+     "name": {
+      "ru": "Burgundy"
+     },
+     "hex": "#5c1d2b",
+     "photos": [
+      "DgPLdFgM2to_0",
+      "DgPLdFgM2to_f4"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Black"
+     },
+     "hex": "#1b1b1d",
+     "photos": [
+      "DeHcO8AMZcV_0"
+     ]
+    }
+   ],
+   "photos": [
+    "De2g57Ns_Tb_0",
+    "DfRSzOlsVFC_f2",
+    "DfRSzOlsVFC_f7",
+    "DfRSzOlsVFC_f8",
+    "DgPLdFgM2to_0",
+    "DgPLdFgM2to_f4",
+    "DeHcO8AMZcV_0"
+   ],
+   "source": "De2g57Ns_Tb",
+   "date": "2026-10-28",
+   "isNew": true
+  },
+  {
+   "slug": "iphone-17-e-pink",
+   "cat": "iphone",
+   "fabric": "new",
+   "name": {
+    "ru": "iPhone 17e, 256 GB, Pink"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "256 GB"
+   ],
+   "lead": {
+    "ru": "Новий, не активований iPhone 17e у ніжному рожевому кольорі."
+   },
+   "details": [
+    {
+     "ru": "Новий, не активований"
+    }
+   ],
+   "colors": [
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Pink"
+     },
+     "hex": "#efcfd2",
+     "photos": [
+      "DeOKQj-M21e_0",
+      "DeOKQj-M21e_f3",
+      "DeOKQj-M21e_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "DeOKQj-M21e_0",
+    "DeOKQj-M21e_f3",
+    "DeOKQj-M21e_f7"
+   ],
+   "source": "DeOKQj-M21e",
+   "date": "2026-10-17",
+   "isNew": false
+  },
+  {
+   "slug": "iphone-16-128",
+   "cat": "iphone",
+   "fabric": "new",
+   "name": {
+    "ru": "iPhone 16, 128 GB"
+   },
+   "price": 39999,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "128 GB"
+   ],
+   "lead": {
+    "ru": "Нові iPhone 16 на 128 GB з фізичною SIM-картою та роком гарантії."
+   },
+   "details": [
+    {
+     "ru": "Фізична SIM"
+    },
+    {
+     "ru": "Гарантія 1 рік"
+    }
+   ],
+   "colors": [
+    {
+     "id": "ultramarine",
+     "name": {
+      "ru": "Ultramarine"
+     },
+     "hex": "#6f7fd6",
+     "photos": [
+      "DgHiBQTMffV_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DgHiBQTMffV_0"
+   ],
+   "source": "DgHiBQTMffV",
+   "date": "2026-11-17",
+   "isNew": true
+  },
+  {
+   "slug": "iphone-16e-white",
+   "cat": "iphone",
+   "fabric": "used",
+   "name": {
+    "ru": "iPhone 16e, 256 GB, White"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "256 GB"
+   ],
+   "lead": {
+    "ru": "iPhone 16e у стані нового: акумулятор 100%, 0 циклів заряду."
+   },
+   "details": [
+    {
+     "ru": "Акумулятор 100%, 0 циклів"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "White"
+     },
+     "hex": "#f2f2f2",
+     "photos": [
+      "DeJd3f4skDD_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DeJd3f4skDD_0"
+   ],
+   "source": "DeJd3f4skDD",
+   "date": "2026-10-15",
+   "isNew": false
+  },
+  {
+   "slug": "iphone-16-pro-max-desert",
+   "cat": "iphone",
+   "fabric": "used",
+   "name": {
+    "ru": "iPhone 16 Pro Max, Desert Titanium"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "128 GB",
+    "256 GB"
+   ],
+   "lead": {
+    "ru": "Вживані iPhone 16 Pro Max в ідеальному стані: рідний акумулятор 93/90%, фізична SIM. Гарантія 1 рік і захисне скло у подарунок."
+   },
+   "details": [
+    {
+     "ru": "Акумулятор 93/90% (рідний)"
+    },
+    {
+     "ru": "Гарантія 1 рік"
+    },
+    {
+     "ru": "Захисне скло у подарунок"
+    }
+   ],
+   "colors": [
+    {
+     "id": "desert",
+     "name": {
+      "ru": "Desert Titanium"
+     },
+     "hex": "#c9ab8f",
+     "photos": [
+      "DfXWcaOIGsx_f3",
+      "DfXWcaOIGsx_f8",
+      "DfXWcaOIGsx_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DfXWcaOIGsx_f3",
+    "DfXWcaOIGsx_f8",
+    "DfXWcaOIGsx_0"
+   ],
+   "source": "DfXWcaOIGsx",
+   "date": "2026-11-07",
+   "isNew": false
+  },
+  {
+   "slug": "iphone-16-pro-256",
+   "cat": "iphone",
+   "fabric": "used",
+   "name": {
+    "ru": "iPhone 16 Pro, 256 GB"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "256 GB"
+   ],
+   "lead": {
+    "ru": "Вживаний iPhone 16 Pro на 256 GB у хорошому стані, акумулятор 90%, з коробкою."
+   },
+   "details": [
+    {
+     "ru": "Акумулятор 90%"
+    },
+    {
+     "ru": "З коробкою"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Black Titanium"
+     },
+     "hex": "#2b2c2e",
+     "photos": [
+      "Dcxv4A3s_Id_f1",
+      "Dcxv4A3s_Id_f3",
+      "Dcxv4A3s_Id_0"
+     ]
+    }
+   ],
+   "photos": [
+    "Dcxv4A3s_Id_f1",
+    "Dcxv4A3s_Id_f3",
+    "Dcxv4A3s_Id_0"
+   ],
+   "source": "Dcxv4A3s_Id",
+   "date": "2026-09-03",
+   "isNew": false
+  },
+  {
+   "slug": "iphone-15-pro-256",
+   "cat": "iphone",
+   "fabric": "used",
+   "name": {
+    "ru": "iPhone 15 Pro, 256 GB"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "256 GB"
+   ],
+   "lead": {
+    "ru": "Вживані iPhone 15 Pro на 256 GB з фізичною SIM — у кольорах Blue, Black та Natural Titanium."
+   },
+   "details": [
+    {
+     "ru": "Фізична SIM"
+    },
+    {
+     "ru": "Кольори: Blue, Black, Natural Titanium"
+    }
+   ],
+   "colors": [
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Blue Titanium"
+     },
+     "hex": "#3d4758",
+     "photos": [
+      "DfXXHgyIxJB_f0",
+      "DfXXHgyIxJB_0"
+     ]
+    },
+    {
+     "id": "natural",
+     "name": {
+      "ru": "Natural Titanium"
+     },
+     "hex": "#b7b0a3",
+     "photos": [
+      "DfXXHgyIxJB_f6",
+      "DfXXHgyIxJB_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DfXXHgyIxJB_f0",
+    "DfXXHgyIxJB_0",
+    "DfXXHgyIxJB_f6",
+    "DfXXHgyIxJB_f3"
+   ],
+   "source": "DfXXHgyIxJB",
+   "date": "2026-11-07",
+   "isNew": false
+  },
+  {
+   "slug": "iphone-15-128",
+   "cat": "iphone",
+   "fabric": "used",
+   "name": {
+    "ru": "iPhone 15, 128 GB, Black"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "128 GB"
+   ],
+   "lead": {
+    "ru": "Вживаний iPhone 15 в ідеальному стані, акумулятор 89/87%."
+   },
+   "details": [
+    {
+     "ru": "Акумулятор 89/87%"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Black"
+     },
+     "hex": "#2a2b2d",
+     "photos": [
+      "DeGpDToM5T0_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DeGpDToM5T0_0"
+   ],
+   "source": "DeGpDToM5T0",
+   "date": "2026-10-13",
+   "isNew": false
+  },
+  {
+   "slug": "iphone-14-pro-gold",
+   "cat": "iphone",
+   "fabric": "used",
+   "name": {
+    "ru": "iPhone 14 Pro / 14 Pro Max, Gold"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "14 Pro · 128 GB",
+    "14 Pro Max · 256 GB"
+   ],
+   "lead": {
+    "ru": "iPhone 14 Pro Max на 256 GB та 14 Pro на 128 GB у кольорі Gold — в ідеальному стані, з гарантією."
+   },
+   "details": [
+    {
+     "ru": "Ідеальний стан"
+    },
+    {
+     "ru": "З гарантією"
+    }
+   ],
+   "colors": [
+    {
+     "id": "gold",
+     "name": {
+      "ru": "Gold"
+     },
+     "hex": "#e4d3b3",
+     "photos": [
+      "DdoT9mRMsQJ_0",
+      "DeUBTdFM6-N_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DdoT9mRMsQJ_0",
+    "DeUBTdFM6-N_f8"
+   ],
+   "source": "DdoT9mRMsQJ",
+   "date": "2026-09-23",
+   "isNew": false
+  },
+  {
+   "slug": "iphone-14-pro-max-black",
+   "cat": "iphone",
+   "fabric": "used",
+   "name": {
+    "ru": "iPhone 14 Pro Max, 256 GB, Space Black"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "256 GB"
+   ],
+   "lead": {
+    "ru": "iPhone 14 Pro Max на 256 GB у кольорі Space Black — з останнього оновлення наявності."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Space Black"
+     },
+     "hex": "#3b3a39",
+     "photos": [
+      "DeUBTdFM6-N_f9",
+      "DeUBTdFM6-N_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DeUBTdFM6-N_f9",
+    "DeUBTdFM6-N_0"
+   ],
+   "source": "DeUBTdFM6-N",
+   "date": "2026-10-17",
+   "isNew": false
+  },
+  {
+   "slug": "ipad-a16-128-silver",
+   "cat": "apple",
+   "fabric": "used",
+   "name": {
+    "ru": "iPad (A16) Wi-Fi, 128 GB, Silver"
+   },
+   "price": 20600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "128 GB"
+   ],
+   "lead": {
+    "ru": "Вживаний iPad (A16) Wi-Fi в ідеальному стані, акумулятор 96%."
+   },
+   "details": [
+    {
+     "ru": "Акумулятор 96%"
+    },
+    {
+     "ru": "Ідеальний стан"
+    }
+   ],
+   "colors": [
+    {
+     "id": "silver",
+     "name": {
+      "ru": "Silver"
+     },
+     "hex": "#e3e4e6",
+     "photos": [
+      "DgK4SkUDOb1_0",
+      "DgK4SkUDOb1_3",
+      "DgK4SkUDOb1_1",
+      "DgK4SkUDOb1_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DgK4SkUDOb1_0",
+    "DgK4SkUDOb1_3",
+    "DgK4SkUDOb1_1",
+    "DgK4SkUDOb1_2"
+   ],
+   "source": "DgK4SkUDOb1",
+   "date": "2026-11-20",
+   "isNew": true
+  },
+  {
+   "slug": "apple-watch-s11-jet-black",
+   "cat": "apple",
+   "fabric": "used",
+   "name": {
+    "ru": "Apple Watch Series 11, 46 mm, Jet Black"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "46 mm · M/L"
+   ],
+   "lead": {
+    "ru": "Apple Watch Series 11 у кольорі Jet Black — стан як новий, розмір 46 mm, ремінець M/L."
+   },
+   "details": [
+    {
+     "ru": "Стан — як новий"
+    }
+   ],
+   "colors": [
+    {
+     "id": "jet",
+     "name": {
+      "ru": "Jet Black"
+     },
+     "hex": "#111111",
+     "photos": [
+      "DfcJyK0seBj_f3",
+      "DfcJyK0seBj_0",
+      "DfcJyK0seBj_f6",
+      "DfcJyK0seBj_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DfcJyK0seBj_f3",
+    "DfcJyK0seBj_0",
+    "DfcJyK0seBj_f6",
+    "DfcJyK0seBj_f1"
+   ],
+   "source": "DfcJyK0seBj",
+   "date": "2026-11-08",
+   "isNew": false
+  },
+  {
+   "slug": "chohol-ryflenyi",
+   "cat": "cases",
+   "fabric": "acc",
+   "name": {
+    "ru": "Преміальний рифлений чохол"
+   },
+   "price": 900,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "18/17 Pro",
+    "18/17 Pro Max"
+   ],
+   "lead": {
+    "ru": "Чохол, що відтворює рифлений дизайн культових валіз: трендові кольори, елегантний вигляд і захист, який не хочеться ховати."
+   },
+   "details": [
+    {
+     "ru": "18/17 Pro — 900 грн"
+    },
+    {
+     "ru": "18/17 Pro Max — 990 грн"
+    }
+   ],
+   "colors": [
+    {
+     "id": "sky",
+     "name": {
+      "ru": "Блакитний"
+     },
+     "hex": "#a9c4de",
+     "photos": [
+      "Dd9PYu5DA0p_0",
+      "Dd9PYu5DA0p_5"
+     ]
+    },
+    {
+     "id": "graphite",
+     "name": {
+      "ru": "Графіт"
+     },
+     "hex": "#3a3a3c",
+     "photos": [
+      "Dd9PYu5DA0p_1",
+      "DdawojtjCBS_0"
+     ]
+    },
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Рожевий"
+     },
+     "hex": "#e7b6c6",
+     "photos": [
+      "Dd9PYu5DA0p_2",
+      "DdawojtjCBS_1"
+     ]
+    },
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Синій"
+     },
+     "hex": "#2d4566",
+     "photos": [
+      "Dd9PYu5DA0p_3"
+     ]
+    },
+    {
+     "id": "silver",
+     "name": {
+      "ru": "Срібний"
+     },
+     "hex": "#d3d4d6",
+     "photos": [
+      "Dd9PYu5DA0p_4",
+      "DdawojtjCBS_2"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd9PYu5DA0p_0",
+    "Dd9PYu5DA0p_5",
+    "Dd9PYu5DA0p_1",
+    "DdawojtjCBS_0",
+    "Dd9PYu5DA0p_2",
+    "DdawojtjCBS_1",
+    "Dd9PYu5DA0p_3",
+    "Dd9PYu5DA0p_4",
+    "DdawojtjCBS_2"
+   ],
+   "source": "Dd9PYu5DA0p",
+   "date": "2026-10-11",
+   "isNew": true
+  },
+  {
+   "slug": "chohol-techwoven-magsafe",
+   "cat": "cases",
+   "fabric": "acc",
+   "name": {
+    "ru": "TechWoven Case with MagSafe"
+   },
+   "price": 1200,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "18/17 Pro",
+    "18/17 Pro Max"
+   ],
+   "lead": {
+    "ru": "Тканинний чохол TechWoven з MagSafe для iPhone 18/17 Pro та Pro Max — Green, Purple, Sienna, Blue, Black."
+   },
+   "details": [
+    {
+     "ru": "1200–1300 грн залежно від моделі"
+    }
+   ],
+   "colors": [
+    {
+     "id": "purple",
+     "name": {
+      "ru": "Purple"
+     },
+     "hex": "#2f2a3e",
+     "photos": [
+      "Dd9OFthDC3__0"
+     ]
+    },
+    {
+     "id": "green",
+     "name": {
+      "ru": "Green"
+     },
+     "hex": "#4b5540",
+     "photos": [
+      "Dd9OFthDC3__1"
+     ]
+    },
+    {
+     "id": "sienna",
+     "name": {
+      "ru": "Sienna"
+     },
+     "hex": "#7a3f2c",
+     "photos": [
+      "Dd9OFthDC3__2"
+     ]
+    },
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Blue"
+     },
+     "hex": "#263452",
+     "photos": [
+      "Dd9OFthDC3__3"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd9OFthDC3__0",
+    "Dd9OFthDC3__1",
+    "Dd9OFthDC3__2",
+    "Dd9OFthDC3__3"
+   ],
+   "source": "Dd9OFthDC3_",
+   "date": "2026-10-11",
+   "isNew": false
+  },
+  {
+   "slug": "chohol-straz",
+   "cat": "cases",
+   "fabric": "acc",
+   "name": {
+    "ru": "Чохол зі стразами"
+   },
+   "price": 900,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "18/17 Pro Max",
+    "18/17 Pro",
+    "16 Pro Max",
+    "16 Pro",
+    "15 Pro Max"
+   ],
+   "lead": {
+    "ru": "Чохол, повністю вкритий мерехтливими стразами — для iPhone від 15 Pro Max до 18 Pro Max. В наявності."
+   },
+   "details": [
+    {
+     "ru": "В наявності"
+    }
+   ],
+   "colors": [
+    {
+     "id": "rose",
+     "name": {
+      "ru": "Рожеве золото"
+     },
+     "hex": "#c9a497",
+     "photos": [
+      "Dcx0TFbDM4w_1",
+      "Dcx0TFbDM4w_0"
+     ]
+    },
+    {
+     "id": "night",
+     "name": {
+      "ru": "Синій вечір"
+     },
+     "hex": "#3d4766",
+     "photos": [
+      "Dcx0TFbDM4w_2"
+     ]
+    },
+    {
+     "id": "silver",
+     "name": {
+      "ru": "Срібло"
+     },
+     "hex": "#c9c9cc",
+     "photos": [
+      "Dcx0TFbDM4w_3",
+      "Dcx0TFbDM4w_4"
+     ]
+    }
+   ],
+   "photos": [
+    "Dcx0TFbDM4w_1",
+    "Dcx0TFbDM4w_0",
+    "Dcx0TFbDM4w_2",
+    "Dcx0TFbDM4w_3",
+    "Dcx0TFbDM4w_4"
+   ],
+   "source": "Dcx0TFbDM4w",
+   "date": "2026-09-04",
+   "isNew": false
+  },
+  {
+   "slug": "chohol-hvylya",
+   "cat": "cases",
+   "fabric": "acc",
+   "name": {
+    "ru": "Proove Gleam Case with Magnetic Ring"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Матовий чохол з креативним дизайном і технологією Magnetic Ring: посилений захист камери та захист від ударів. Пластик і метал."
+   },
+   "details": [
+    {
+     "ru": "Magnetic Ring"
+    },
+    {
+     "ru": "Посилений захист камери"
+    }
+   ],
+   "colors": [
+    {
+     "id": "wave",
+     "name": {
+      "ru": "Хвиля"
+     },
+     "hex": "#3a4f7e",
+     "photos": [
+      "Dc0uzFbMVns_0",
+      "Dc0uzFbMVns_f0"
+     ]
+    },
+    {
+     "id": "sunset",
+     "name": {
+      "ru": "Захід сонця"
+     },
+     "hex": "#6b4a46",
+     "photos": [
+      "Dc0uzFbMVns_f4",
+      "Dc0uzFbMVns_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc0uzFbMVns_0",
+    "Dc0uzFbMVns_f0",
+    "Dc0uzFbMVns_f4",
+    "Dc0uzFbMVns_f3"
+   ],
+   "source": "Dc0uzFbMVns",
+   "date": "2026-09-07",
+   "isNew": false
+  },
+  {
+   "slug": "remineets-straz",
+   "cat": "cases",
+   "fabric": "acc",
+   "name": {
+    "ru": "Ремінець зі стразами для Apple Watch"
+   },
+   "price": 690,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "38/40/41",
+    "42/44/45",
+    "49"
+   ],
+   "lead": {
+    "ru": "Ремінець для Apple Watch, оздоблений кристалами, — на всі серії годинника."
+   },
+   "details": [
+    {
+     "ru": "На всі серії: 38/40/42/44/41/45/49 мм"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mix",
+     "name": {
+      "ru": "Срібло · золото · чорний"
+     },
+     "hex": "#b8a27a",
+     "photos": [
+      "DgPdxIjsmHd_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DgPdxIjsmHd_0"
+   ],
+   "source": "DgPdxIjsmHd",
+   "date": "2026-11-24",
+   "isNew": true
+  },
+  {
+   "slug": "remineets-metal",
+   "cat": "cases",
+   "fabric": "acc",
+   "name": {
+    "ru": "Металевий ланковий ремінець"
+   },
+   "price": 650,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "38/40/41",
+    "42/44/45",
+    "49"
+   ],
+   "lead": {
+    "ru": "Металевий ланковий ремінець для Apple Watch — на всі серії."
+   },
+   "details": [
+    {
+     "ru": "На всі серії: 38/40/42/44/41/45/49 мм"
+    }
+   ],
+   "colors": [
+    {
+     "id": "rose",
+     "name": {
+      "ru": "Рожеве золото"
+     },
+     "hex": "#c29a8d",
+     "photos": [
+      "Df4y6OWjHzT_0"
+     ]
+    },
+    {
+     "id": "gold",
+     "name": {
+      "ru": "Золото"
+     },
+     "hex": "#c8a95f",
+     "photos": [
+      "Df4y6OWjHzT_1"
+     ]
+    }
+   ],
+   "photos": [
+    "Df4y6OWjHzT_0",
+    "Df4y6OWjHzT_1"
+   ],
+   "source": "Df4y6OWjHzT",
+   "date": "2026-11-12",
+   "isNew": false
+  },
+  {
+   "slug": "proove-tender-pro",
+   "cat": "gadgets",
+   "fabric": "acc",
+   "name": {
+    "ru": "Навушники Proove Tender Pro with ANC"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Глибокий насичений звук, ефективне шумопоглинання й комфорт з першої хвилини. Стильний мінімалізм і компактність."
+   },
+   "details": [
+    {
+     "ru": "Активне шумопоглинання (ANC)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білі"
+     },
+     "hex": "#f1f1f1",
+     "photos": [
+      "Dgc2UxiiMLF_0",
+      "Dgc2UxiiMLF_1",
+      "Dgc2UxiiMLF_2"
+     ]
+    }
+   ],
+   "photos": [
+    "Dgc2UxiiMLF_0",
+    "Dgc2UxiiMLF_1",
+    "Dgc2UxiiMLF_2"
+   ],
+   "source": "Dgc2UxiiMLF",
+   "date": "2026-12-02",
+   "isNew": true
+  },
+  {
+   "slug": "proove-x-core-20w",
+   "cat": "gadgets",
+   "fabric": "acc",
+   "name": {
+    "ru": "Портативна батарея Proove X-Core 20W"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Компактний павербанк з потужністю 20 Вт у кількох кольорах."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "orange",
+     "name": {
+      "ru": "Помаранчева"
+     },
+     "hex": "#e5622a",
+     "photos": [
+      "DdBxfxWMCqs_f1",
+      "DdBxfxWMCqs_0",
+      "DdBxfxWMCqs_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DdBxfxWMCqs_f1",
+    "DdBxfxWMCqs_0",
+    "DdBxfxWMCqs_f6"
+   ],
+   "source": "DdBxfxWMCqs",
+   "date": "2026-09-16",
+   "isNew": false
+  },
+  {
+   "slug": "kabel-usb-c-60w",
+   "cat": "gadgets",
+   "fabric": "acc",
+   "name": {
+    "ru": "USB-C 60W Charge Cable (1 m)"
+   },
+   "price": 950,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Кабель USB-C для заряджання потужністю 60 Вт, довжина 1 м."
+   },
+   "details": [
+    {
+     "ru": "Довжина 1 м"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f4f4f4",
+     "photos": [
+      "Dd_tpK_DC_z_0",
+      "Dd_tpK_DC_z_1"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd_tpK_DC_z_0",
+    "Dd_tpK_DC_z_1"
+   ],
+   "source": "Dd_tpK_DC_z",
+   "date": "2026-10-11",
+   "isNew": false
+  },
+  {
+   "slug": "liper-trymach",
+   "cat": "gadgets",
+   "fabric": "acc",
+   "name": {
+    "ru": "Гнучкий тримач Liper"
+   },
+   "price": 150,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Універсальні гнучкі ліпери: можна використовувати як підставку або тримач телефону."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Рожевий"
+     },
+     "hex": "#ef4f9a",
+     "photos": [
+      "DcygUaljCJL_0",
+      "DcygUaljCJL_2",
+      "DcygUaljCJL_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DcygUaljCJL_0",
+    "DcygUaljCJL_2",
+    "DcygUaljCJL_3"
+   ],
+   "source": "DcygUaljCJL",
+   "date": "2026-09-04",
+   "isNew": false
+  },
+  {
+   "slug": "proove-mysha",
+   "cat": "gadgets",
+   "fabric": "acc",
+   "name": {
+    "ru": "Бездротова миша Proove"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Proove Sweeper — простий дизайн у поєднанні з комфортом."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Біла"
+     },
+     "hex": "#efefef",
+     "photos": [
+      "Dc-ezKnjCtE_0"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорна"
+     },
+     "hex": "#1d1d1f",
+     "photos": [
+      "Dc-ezKnjCtE_1"
+     ]
+    }
+   ],
+   "photos": [
+    "Dc-ezKnjCtE_0",
+    "Dc-ezKnjCtE_1"
+   ],
+   "source": "Dc-ezKnjCtE",
+   "date": "2026-09-08",
+   "isNew": false
+  },
+  {
+   "slug": "podarunkovyi-sertyfikat",
+   "cat": "gadgets",
+   "fabric": "acc",
+   "name": {
+    "ru": "Подарунковий сертифікат MY Touch"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Коли хочеться зробити приємне, але складно вгадати з подарунком: обирайте сертифікат, даруйте емоції, а вибір залишайте тому, хто його отримає."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#202022",
+     "photos": [
+      "DffwTmfDCe-_1",
+      "DffwTmfDCe-_0",
+      "DffwTmfDCe-_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DffwTmfDCe-_1",
+    "DffwTmfDCe-_0",
+    "DffwTmfDCe-_2"
+   ],
+   "source": "DffwTmfDCe-",
+   "date": "2026-11-10",
+   "isNew": false
+  }
+ ],
+ "fabrics": {
+  "new": {
+   "ru": "Новий"
+  },
+  "used": {
+   "ru": "Вживаний"
+  },
+  "acc": {
+   "ru": "Аксесуар"
+  }
+ },
+ "cats": [
+  {
+   "id": "iphone",
+   "name": {
+    "ru": "iPhone"
+   },
+   "lead": {
+    "ru": "Нові та вживані з гарантією"
+   },
+   "cover": "DgHiBQTMffV_0"
+  },
+  {
+   "id": "apple",
+   "name": {
+    "ru": "iPad та Apple Watch"
+   },
+   "lead": {
+    "ru": "Планшети й годинники"
+   },
+   "cover": "DgK4SkUDOb1_0"
+  },
+  {
+   "id": "cases",
+   "name": {
+    "ru": "Чохли та ремінці"
+   },
+   "lead": {
+    "ru": "Для iPhone і Apple Watch"
+   },
+   "cover": "Dd9PYu5DA0p_0"
+  },
+  {
+   "id": "gadgets",
+   "name": {
+    "ru": "Гаджети та аксесуари"
+   },
+   "lead": {
+    "ru": "Навушники, кабелі, павербанки"
+   },
+   "cover": "Dgc2UxiiMLF_0"
+  }
+ ],
+ "ed": {
+  "DfRSzOlsVFC_f7": [
+   720,
+   1280
+  ],
+  "DgPLdFgM2to_0": [
+   900,
+   1600
+  ],
+  "DeHcO8AMZcV_0": [
+   1400,
+   1867
+  ],
+  "Dd9PYu5DA0p_0": [
+   853,
+   1137
+  ],
+  "DdawojtjCBS_1": [
+   1400,
+   1400
+  ],
+  "Dcx0TFbDM4w_1": [
+   853,
+   1137
+  ],
+  "Dgc2UxiiMLF_0": [
+   1400,
+   1867
+  ],
+  "DfcJyK0seBj_f3": [
+   720,
+   1280
+  ],
+  "DgK4SkUDOb1_0": [
+   1400,
+   1867
+  ],
+  "DfXWcaOIGsx_f3": [
+   720,
+   1280
+  ],
+  "Dd9OFthDC3__1": [
+   960,
+   1280
+  ],
+  "DeUBTdFM6-N_f8": [
+   720,
+   1280
+  ],
+  "DdBxfxWMCqs_f1": [
+   720,
+   1280
+  ],
+  "DfXXHgyIxJB_f0": [
+   720,
+   1280
+  ],
+  "DgHiBQTMffV_0": [
+   1400,
+   1867
+  ]
+ }
+}

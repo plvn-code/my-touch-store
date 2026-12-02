@@ -1,0 +1,5 @@
+/* Per-site design tokens / overrides (not synced from the template). */
+:root {
+  --brand: #111111;
+  --pr: 3 / 4; /* product photos: 3:4 for gadgets */
+}
