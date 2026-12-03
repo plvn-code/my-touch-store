@@ -6,7 +6,7 @@ New & used iPhones with 1-year warranty, iPad, Apple Watch, cases/straps, Proove
 Brief 2026-12-02: white onebyone.ua style, photos from the last ~3 months. Site: **Ukrainian only**, ₴, cards **3:4**
 (`--pr` in site.css), «size» = model/memory variant (`sizeHelp: false` → no «Підберіть мені»), facet «Стан» (новий/вживаний).
 Decorative third-party case brands (Rimowa/Swarovski-style) are not named. Port **3064**, Chrome. Folder `~/Desktop/mytouch`.
-Not on GitHub/Vercel yet.
+GitHub **plvn-code/my-touch-store** (public, `~/.local/bin/gh`). Vercel: vladgogal account, project **mytouch-bershad** → https://mytouch-bershad.vercel.app (framework nextjs, SSO off, env NEXT_PUBLIC_SITE_URL). Deploy: `vercel --global-config ~/.vercel-crm deploy --prod --yes` (or `~/Desktop/_ig/ship.sh <folder> my-touch-store mytouch-bershad`); if the domain doesn't move, `vercel --global-config ~/.vercel-crm alias set <deployment url> mytouch-bershad.vercel.app`. CLI deploys only; noindex until launch. Commit + push + deploy after each finished task.
 
 
 **Talk to the user in Russian.** The client section at the top of this file says who the client is, the languages and
